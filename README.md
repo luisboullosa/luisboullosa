@@ -1,7 +1,7 @@
 # Luis Boullosa
 
 **Research Software Engineer & Scientific Programmer**  
-*Groningen, Netherlands* · [LinkedIn](https://www.linkedin.com/in/luis-boullosa) · [Email](mailto:luis.fernando.vvb@gmail.com)
+*Groningen, Netherlands* · [Website](https://luisboullosa.me/) · [LinkedIn](https://www.linkedin.com/in/luis-boullosa)
 
 I build high-performance scientific software, simulation models, and reproducible data pipelines. My background combines computational biology, systems programming (`C++`, `Rust`, `CUDA`), and rigorous statistical data engineering (`R`, `Python`, `SAS`) across academic and regulated environments.
 
@@ -61,4 +61,4 @@ I am currently open to **Research Software Engineering (RSE)**, **Scientific Pro
 * **Scope:** 24–32 hours/week or predictable flexible arrangements.
 * **Topics of interest:** Scientific simulation, high-performance computing, open-data tooling, computational biology, and local-first software.
 
-Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/luis-boullosa) or [email](mailto:luis.fernando.vvb@gmail.com).
+Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/luis-boullosa) or the contact form on [luisboullosa.me](https://luisboullosa.me/).
